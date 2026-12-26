@@ -1,3 +1,5 @@
+[![Metatext security grade](https://metatext.io/api/badge/repo/wasp-lang/open-saas.svg)](https://metatext.io/tools/skills/repo/wasp-lang/open-saas)
+
 ## Welcome to your new SaaS App! 🎉
 
 <div style="display: flex; gap: 16px; align-items: center;">
